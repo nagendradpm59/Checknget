@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checknget - Premium Quality Goods</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Define a custom gold color in Tailwind config */
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'cn-black': '#121212', /* Near-black for main background */
+                        'cn-gold': '#FFD700', /* Classic Gold for accents */
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                },
+            }
+        }
+    </style>
+</head>
+<body class="bg-cn-black text-gray-100 font-sans">
+
+    <!-- Header & Navigation -->
+    <header class="shadow-lg sticky top-0 z-50 bg-cn-black/95 backdrop-blur-sm border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#" class="text-3xl font-extrabold tracking-widest text-cn-gold">
+                Checknget
+            </a>
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#new-arrivals" class="hover:text-cn-gold transition duration-200">New Arrivals</a>
+                <a href="#collections" class="hover:text-cn-gold transition duration-200">Collections</a>
+                <a href="#products" class="hover:text-cn-gold transition duration-200">Shop All</a>
+                <a href="#" class="hover:text-cn-gold transition duration-200">Contact</a>
+            </nav>
+            <!-- Cart/User Icons -->
+            <div class="flex items-center space-x-4">
+                <button aria-label="Search" class="hover:text-cn-gold transition duration-200 p-1">
+                    <!-- Search Icon (Lucide-react inspired SVG) -->
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                </button>
+                <button aria-label="Shopping Cart" class="relative hover:text-cn-gold transition duration-200 p-1">
+                    <!-- Shopping Cart Icon -->
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                    <span class="absolute top-0 right-0 inline-flex items-center justify-center p-1 w-2 h-2 text-xs font-bold leading-none transform translate-x-1/2 -translate-y-1/2 bg-cn-gold rounded-full ring-2 ring-cn-black"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section: Premium Look -->
+        <section class="relative h-[60vh] md:h-[80vh] flex items-center justify-center border-b border-cn-gold/50"
+                 style="background-image: url('https://placehold.co/1920x800/222/FFF?text=Premium+Design+Background'); background-size: cover; background-position: center;">
+            
+            <div class="absolute inset-0 bg-cn-black opacity-60"></div>
+            
+            <div class="relative z-10 text-center p-6 max-w-4xl mx-auto">
+                <h1 class="text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight mb-4 leading-tight text-white drop-shadow-lg">
+                    <span class="text-cn-gold">Refined</span> Style. Impeccable Quality.
+                </h1>
+                <p class="text-lg sm:text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
+                    Discover hand-selected collections where craftsmanship meets contemporary design.
+                </p>
+                <button class="bg-cn-gold text-cn-black font-semibold py-3 px-8 rounded-lg shadow-xl hover:bg-yellow-400 transition duration-300 transform hover:scale-[1.05] ring-2 ring-cn-gold">
+                    Explore New Arrivals
+                </button>
+            </div>
+        </section>
+
+        <!-- Product Showcase Section -->
+        <section id="products" class="py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12 border-b border-cn-gold/50 pb-2 inline-block mx-auto text-cn-gold" id="new-arrivals">
+                Featured Masterpieces
+            </h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Product Card 1 -->
+                <div class="group bg-gray-800/50 rounded-xl overflow-hidden shadow-2xl border border-gray-700 hover:border-cn-gold transition duration-300">
+                    <div class="relative overflow-hidden">
+                        <img src="https://placehold.co/600x600/333/FFF?text=Luxury+Watch" alt="Luxury Gold Watch" class="w-full h-72 object-cover transition duration-500 group-hover:scale-105">
+                        <div class="absolute top-3 right-3 bg-cn-gold text-cn-black text-xs font-bold px-3 py-1 rounded-full">New</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-white mb-2 truncate">Executive Chronometer</h3>
+                        <p class="text-gray-400 mb-4 text-sm">Finely crafted timepiece with a sapphire crystal face.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-cn-gold">$1,299</span>
+                            <button class="bg-cn-gold text-cn-black text-sm font-medium py-2 px-4 rounded-full hover:bg-yellow-400 transition duration-300">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="group bg-gray-800/50 rounded-xl overflow-hidden shadow-2xl border border-gray-700 hover:border-cn-gold transition duration-300">
+                    <div class="relative overflow-hidden">
+                        <img src="https://placehold.co/600x600/444/FFF?text=Leather+Briefcase" alt="Premium Leather Briefcase" class="w-full h-72 object-cover transition duration-500 group-hover:scale-105">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-white mb-2 truncate">Ambassador Briefcase</h3>
+                        <p class="text-gray-400 mb-4 text-sm">Italian leather, hand-stitched with polished gold hardware.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-cn-gold">$549</span>
+                            <button class="bg-cn-gold text-cn-black text-sm font-medium py-2 px-4 rounded-full hover:bg-yellow-400 transition duration-300">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product Card 3 -->
+                <div class="group bg-gray-800/50 rounded-xl overflow-hidden shadow-2xl border border-gray-700 hover:border-cn-gold transition duration-300">
+                    <div class="relative overflow-hidden">
+                        <img src="https://placehold.co/600x600/555/FFF?text=Designer+Shoes" alt="Designer Loafers" class="w-full h-72 object-cover transition duration-500 group-hover:scale-105">
+                        <div class="absolute top-3 left-3 bg-cn-black text-cn-gold text-xs font-bold px-3 py-1 rounded-full border border-cn-gold">Sale</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-white mb-2 truncate">Milan Loafers</h3>
+                        <p class="text-gray-400 mb-4 text-sm">Sleek velvet finish with subtle gold piping detail.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xl line-through text-gray-500">$350</span>
+                            <span class="text-2xl font-bold text-red-500 ml-3">$245</span>
+                            <button class="bg-cn-gold text-cn-black text-sm font-medium py-2 px-4 rounded-full hover:bg-yellow-400 transition duration-300">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="group bg-gray-800/50 rounded-xl overflow-hidden shadow-2xl border border-gray-700 hover:border-cn-gold transition duration-300">
+                    <div class="relative overflow-hidden">
+                        <img src="https://placehold.co/600x600/666/FFF?text=High+End+Accessory" alt="Sculpted Accessory" class="w-full h-72 object-cover transition duration-500 group-hover:scale-105">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-white mb-2 truncate">Sculpted Cufflinks</h3>
+                        <p class="text-gray-400 mb-4 text-sm">Limited edition, plated with genuine 18k gold.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-cn-gold">$199</span>
+                            <button class="bg-cn-gold text-cn-black text-sm font-medium py-2 px-4 rounded-full hover:bg-yellow-400 transition duration-300">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="text-center mt-12">
+                 <button class="border border-cn-gold text-cn-gold font-semibold py-3 px-8 rounded-lg shadow-xl hover:bg-cn-gold hover:text-cn-black transition duration-300">
+                    View All Products
+                </button>
+            </div>
+        </section>
+
+        <!-- Newsletter/Call to Action -->
+        <section class="bg-gray-800 py-16 mt-12 md:mt-16" id="collections">
+            <div class="max-w-4xl mx-auto text-center px-4">
+                <h2 class="text-3xl font-bold text-cn-gold mb-3">
+                    The Elite Collection
+                </h2>
+                <p class="text-gray-300 mb-8 max-w-2xl mx-auto">
+                    Be the first to know about exclusive drops and limited edition pieces. Join our mailing list for immediate access.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                    <input type="email" placeholder="Enter your professional email address" class="w-full sm:w-80 p-3 rounded-lg bg-cn-black text-white border border-gray-700 focus:border-cn-gold focus:ring-1 focus:ring-cn-gold transition duration-200" required>
+                    <button class="bg-cn-gold text-cn-black font-semibold py-3 px-8 rounded-lg shadow-lg hover:bg-yellow-400 transition duration-300">
+                        Subscribe Now
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-cn-black border-t border-gray-800 pt-10 pb-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h4 class="text-lg font-bold text-cn-gold mb-4">Checknget</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-cn-gold transition duration-200">Our Story</a></li>
+                        <li><a href="#" class="hover:text-cn-gold transition duration-200">Careers</a></li>
+                        <li><a href="#" class="hover:text-cn-gold transition duration-200">Press</a></li>
+                        <li><a href="#" class="hover:text-cn-gold transition duration-200">Affiliates</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold text-cn-gold mb-4">Customer Care</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-cn-gold transition duration-200">Shipping & Returns</a></li>
+                        <li><a href="#" class="hover:text-cn-gold transition duration-200">FAQ</a></li>
+                        <li><a href="#" class="hover:text-cn-gold transition duration-200">Track Order</a></li>
+                        <li><a href="#" class="hover:text-cn-gold transition duration-200">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold text-cn-gold mb-4">Legal</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-cn-gold transition duration-200">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-cn-gold transition duration-200">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-span-2 md:col-span-1">
+                    <h4 class="text-lg font-bold text-cn-gold mb-4">Connect</h4>
+                    <p class="text-sm text-gray-400">Follow us on social media for design inspiration and special offers.</p>
+                    <div class="flex space-x-4 mt-3">
+                        <!-- Social Media Icons (simplified) -->
+                        <a href="#" class="text-gray-400 hover:text-cn-gold transition duration-200" aria-label="Instagram">
+                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-cn-gold transition duration-200" aria-label="Facebook">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-cn-gold transition duration-200" aria-label="Twitter">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1 0 2.5.5 3.5.5 0 1.5-.5 2.5-1.5 3s-3.4 3.4-3.4 3.4-5 5-10.5 5c-4.3 0-8.2-2.5-10.2-5.5.9.1 1.5.1 2.5-.3 0 0-2 0-3.5-1.5-.5-1-1-2-.5-3.5 1-.5 2-.5 3-.5 0 0-2 0-4-2 0 0 .5-1.5 2.5-2 0 0-.5-1-1.5-2.5 1-.5 2 0 3 .5-1-1-2-2-2-4 0-1 1-2 2-2z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center pt-6 border-t border-gray-900">
+                <p class="text-sm text-gray-500">&copy; <span id="year"></span> Checknget. All rights reserved. | Crafted with Distinction.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Set current year dynamically in the footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
